@@ -1,4 +1,4 @@
-# PC With Your Friends
+# PC Building With Your Friends
 
 A silly co-op game for 1 to 6 friends inside a giant PC. Play it in Chrome or Edge on a computer.
 
